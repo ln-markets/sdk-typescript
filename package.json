@@ -1,6 +1,6 @@
 {
   "name": "@ln-markets/sdk",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "TypeScript SDK for LNMarkets API",
   "keywords": [
     "api",
@@ -62,7 +62,7 @@
     "eventemitter3": "5.0.4",
     "ky": "2.2.0",
     "ts-pattern": "5.9.2",
-    "ws": "8.22.2"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@types/node": "26.6.6",
